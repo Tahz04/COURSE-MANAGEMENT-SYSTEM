@@ -4,15 +4,15 @@
 
 * PHP >= 8.1
 * Composer
-* MySQL hoặc MariaDB
-* XAMPP / Laragon (khuyến nghị)
+* MySQL 
+* XAMPP 
 
 ## Cài đặt và chạy project
 
 ### 1. Clone project
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Tahz04/COURSE-MANAGEMENT-SYSTEM.git
 cd COURSE-MANAGEMENT-SYSTEM
 ```
 
